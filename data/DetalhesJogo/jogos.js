@@ -1,0 +1,65 @@
+export const jogos = [
+  {
+    id: 1,
+    grupo: 'Grupo C',
+    pais1: 'Brasil',
+    pais2: 'Escócia',
+    bandeira1: 'https://flagcdn.com/w320/br.png',
+    bandeira2: 'https://flagcdn.com/w320/gb-sct.png',
+    hora: '19:00',
+    data: '24 JUN • QUA',
+    estadio: 'Estádio Azteca',
+    cidade: 'Cidade do México',
+    status: 'proximo',
+
+    confrontos: [
+      {
+        id: 1,
+        pais1: 'Brasil',
+        pais2: 'Escócia',
+        bandeira1: 'https://flagcdn.com/w320/br.png',
+        bandeira2: 'https://flagcdn.com/w320/gb-sct.png',
+        placar: '2 x 1',
+        data: 'Copa 1998',
+        competicao: 'Copa do Mundo',
+      },
+      {
+        id: 2,
+        pais1: 'Brasil',
+        pais2: 'Escócia',
+        bandeira1: 'https://flagcdn.com/w320/br.png',
+        bandeira2: 'https://flagcdn.com/w320/gb-sct.png',
+        placar: '1 x 0',
+        data: 'Amistoso 2011',
+        competicao: 'Amistoso',
+      },
+    ],
+  },
+
+  {
+    id: 2,
+    grupo: 'Grupo J',
+    pais1: 'Argentina',
+    pais2: 'Áustria',
+    bandeira1: 'https://flagcdn.com/w320/ar.png',
+    bandeira2: 'https://flagcdn.com/w320/at.png',
+    hora: '14:00',
+    data: '22 JUN • SEG',
+    estadio: 'MetLife Stadium',
+    cidade: 'Nova Jersey',
+    status: 'proximo',
+
+    confrontos: [
+      {
+        id: 1,
+        pais1: 'Argentina',
+        pais2: 'Áustria',
+        bandeira1: 'https://flagcdn.com/w320/ar.png',
+        bandeira2: 'https://flagcdn.com/w320/at.png',
+        placar: '2 x 0',
+        data: 'Amistoso',
+        competicao: 'Internacional',
+      },
+    ],
+  },
+];
